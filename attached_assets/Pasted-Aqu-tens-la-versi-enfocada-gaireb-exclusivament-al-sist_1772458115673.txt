@@ -1,0 +1,211 @@
+Aquí tens la versió enfocada gairebé exclusivament al **sistema d’arrossegar i deixar anar (drag & drop)**, optimitzada perquè la IA generi una experiència molt treballada, amb animacions i lògica avançada.
+
+En format Markdown, clara i professional.
+
+---
+
+# Prompt Pro-Level — Joc Educatiu Drag & Drop Immersiu
+
+## Objectiu
+
+Crea una aplicació web interactiva centrada principalment en una mecànica avançada de **Drag & Drop** per aprendre sobre els règims totalitaris europeus dels anys 1920-1930.
+
+El joc ha de ser visualment immersiu, fluid i amb animacions modernes. Enfocament estrictament educatiu i crític. Incloure pantalla inicial amb contextualització històrica i advertiment educatiu.
+
+---
+
+## Personatges
+
+Incloure quatre líders:
+
+* Benito Mussolini
+* Adolf Hitler
+* Ióssif Stalin
+* Francisco Franco
+
+Per cada líder utilitzar les dades de la graella base:
+
+* Sobrenom
+* Partit
+* Any d’arribada al poder
+* Emblema
+* Uniforme
+* Salutació
+* Forces paramilitars
+* Mostra de força
+* Sistema polític inicial
+* Política econòmica
+* Lleis racials o persecucions
+* Any i causa de la mort
+
+---
+
+# Mecànica Principal — Drag & Drop Avançat
+
+## Estructura visual
+
+Pantalla dividida en:
+
+* Zona superior: targetes arrossegables
+* Zona inferior: 4 columnes fixes (una per cada líder)
+* Cada columna amb:
+
+  * Foto del líder
+  * Nom
+  * Espais buits animats per rebre targetes
+
+---
+
+## Tipus de targetes arrossegables
+
+Barrejar aleatòriament:
+
+* Emblemes
+* Esdeveniments històrics
+* Uniformes
+* Forces paramilitars
+* Dates
+* Lleis racials
+* Polítiques econòmiques
+
+Les targetes han de tenir:
+
+* Imatge + text curt
+* Ombra suau
+* Efecte 3D lleu
+* Hover amb elevació
+* Cursor personalitzat
+
+---
+
+## Comportament Drag & Drop
+
+Implementar:
+
+* Drag fluid amb transform scale(1.05)
+* Ombra dinàmica mentre s’arrossega
+* Highlight animat de la columna vàlida quan la targeta s’hi apropa
+* Snap suau quan es deixa correctament
+* Retorn animat si és incorrecte
+
+Si correcte:
+
+* Glow verd subtil
+* So lleu positiu
+* Puntuació +10 amb animació incremental
+* Targeta queda bloquejada
+
+Si incorrecte:
+
+* Vibració lleu
+* Glow vermell breu
+* −5 punts
+* Retorn animat a l’origen
+
+---
+
+## Sistema de puntuació
+
+* Puntuació visible fixa a la cantonada
+* Barra de progrés animada
+* Bonus per velocitat
+* Combo si encerta 3 seguides
+* Penalització suau per errors repetits
+
+Guardar progrés amb localStorage.
+
+---
+
+## Nivells Progressius
+
+### Nivell 1 — Bàsic
+
+Només emblemes i dates.
+
+### Nivell 2 — Intermedi
+
+Afegir esdeveniments i forces paramilitars.
+
+### Nivell 3 — Avançat
+
+Afegir polítiques econòmiques i lleis racials.
+
+Incrementar dificultat:
+
+* Més targetes
+* Menys temps
+* Columnes amb menys espai visual
+
+---
+
+## Animacions
+
+Implementar:
+
+* Aparició escalonada de targetes (stagger animation)
+* Transicions suaus entre nivells
+* Efecte parallax subtil al fons
+* Microinteraccions en clics
+* Efecte de pols suau en objectius correctes
+* Animació de “desbloqueig” en completar una columna
+
+Preferible usar:
+
+* React + Framer Motion
+  o
+* CSS avançat amb transitions i keyframes
+
+---
+
+## Estètica
+
+* Tons gris fosc, marró, vermell apagat
+* Textura lleu de paper antic
+* Overlay fosc a imatges
+* Tipografia clara amb estil històric
+* Ambient Europa anys 30
+
+Les imatges han d’incloure:
+
+* Fotografies reals dels líders
+* Emblemes
+* Imatges dels esdeveniments
+
+Aplicar:
+
+* Zoom lleu en hover
+* Fade-in progressiu
+* Transicions suaus en carregar
+
+---
+
+## Pantalla Final
+
+Mostrar:
+
+* Puntuació total
+* Percentatge d’encerts
+* Temps total
+* Estadístiques per líder (quants errors)
+* Missatge final educatiu
+
+Incloure animació discreta de celebració si supera el 80%.
+
+Botons:
+
+* Reiniciar
+* Tornar al menú
+* Repetir nivell
+
+---
+
+## Requisits Tècnics
+
+* React per components
+* Estat global per puntuació i nivells
+* Lògica modular
+* Codi net i comentat
+* Totalment responsive
+* Experiència fluida a 60fps
+
+Genera el codi complet funcional amb especial atenció a la qualitat del sistema Drag & Drop i les animacions.
