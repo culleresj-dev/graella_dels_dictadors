@@ -77,33 +77,31 @@ export function GamePage() {
           <div className="m-auto max-w-3xl bg-secondary/95 vintage-border p-8 md:p-12 rounded-lg shadow-2xl relative">
             <div className="absolute inset-0 paper-texture opacity-30 pointer-events-none"></div>
             <div className="relative z-10 flex flex-col items-center text-center gap-6">
-              <ShieldAlert className="w-20 h-20 text-primary mb-2" />
+              <div className="w-full h-64 overflow-hidden rounded-lg border-2 border-primary/20 shadow-lg mb-4">
+                <img 
+                  src="https://www.cope.es/files/og_thumbnail/uploads/2025/04/30/68125e4063517.jpeg" 
+                  alt="Portada" 
+                  className="w-full h-full object-cover"
+                />
+              </div>
               <h1 className="text-4xl md:text-5xl font-display font-bold text-secondary-foreground mb-2">
-                Europa als Anys 30
+                FEINA HISTÒRIA 4 ESO B
               </h1>
-              <h2 className="text-xl text-primary font-bold tracking-widest uppercase">L'ascens dels totalitarismes</h2>
+              <h2 className="text-xl text-primary font-bold tracking-widest uppercase">Per Marcel Àvila i Asier Roset</h2>
               
-              <div className="bg-background/80 p-6 rounded border border-border mt-4 text-left space-y-4 shadow-inner">
-                <p className="text-muted-foreground leading-relaxed">
-                  L'Europa d'entreguerres va ser testimoni de l'enfonsament de les democràcies i l'aparició de règims totalitaris i autoritaris que van portar el món al desastre.
+              <div className="bg-background/80 p-6 rounded border border-border mt-4 text-left space-y-4 shadow-inner w-full">
+                <p className="text-muted-foreground leading-relaxed text-center">
+                  Benvinguts a l'aplicació interactiva sobre els líders totalitaris del segle XX.
                 </p>
-                <p className="text-muted-foreground leading-relaxed font-bold border-l-4 border-primary pl-4">
-                  Advertència: Aquest joc té una finalitat purament educativa per comprendre la història i prevenir que es repeteixin els errors del passat.
-                </p>
-                <p className="text-sm text-muted-foreground italic">
-                  Instruccions: Arrossega cada concepte, llei o esdeveniment al líder històric corresponent. Combina encerts per guanyar més punts!
+                <p className="text-sm text-muted-foreground italic text-center">
+                  Instruccions: Arrossega cada concepte o imatge al líder corresponent basant-te en la informació històrica.
                 </p>
               </div>
 
               <div className="flex gap-4 mt-6">
                 <Button size="lg" onClick={startGame} className="text-lg px-10 py-6 animate-pulse hover:animate-none">
-                  <Play className="mr-2 h-6 w-6" /> Començar l'Exploració
+                  <Play className="mr-2 h-6 w-6" /> Començar
                 </Button>
-                <Link href="/leaderboard">
-                  <Button variant="outline" size="lg" className="text-lg py-6">
-                    <Trophy className="mr-2 h-6 w-6" /> Rànquing
-                  </Button>
-                </Link>
               </div>
             </div>
           </div>

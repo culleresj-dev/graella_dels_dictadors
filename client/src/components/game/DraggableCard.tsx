@@ -58,7 +58,11 @@ export function DraggableCard({ card, onDrop, isShaking }: DraggableCardProps) {
           {card.type}
         </span>
       </div>
-      <p className="text-sm font-medium font-display leading-relaxed">{card.content}</p>
+      {card.content.startsWith("http") ? (
+        <img src={card.content} alt={card.type} className="w-full h-32 object-contain rounded-sm" />
+      ) : (
+        <p className="text-sm font-medium font-display leading-relaxed">{card.content}</p>
+      )}
     </motion.div>
   );
 }
