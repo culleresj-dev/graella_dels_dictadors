@@ -36,22 +36,22 @@ async function seed() {
     // Nivell 2: Emblemes i Anys (Amb fotos)
     { leaderId: mussoliniId, type: "Emblema", content: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Flag_of_Italian_Fascism.svg/1280px-Flag_of_Italian_Fascism.svg.png", level: 2 },
     { leaderId: hitlerId, type: "Emblema", content: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Nazi_Swastika.svg/250px-Nazi_Swastika.svg.png", level: 2 },
-    { leaderId: stalinId, type: "Emblema", content: "Falç i martell", level: 2 },
+    { leaderId: stalinId, type: "Emblema", content: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_the_Soviet_Union.svg/250px-Flag_of_the_Soviet_Union.svg.png", level: 2 },
     { leaderId: francoId, type: "Emblema", content: "https://estandartesybanderas.com/wp-content/uploads/2024/08/BANDERA-AGUILA-SAN-JUAN.jpeg", level: 2 },
     { leaderId: mussoliniId, type: "Arribada al poder", content: "1922", level: 2 },
     { leaderId: hitlerId, type: "Arribada al poder", content: "1933", level: 2 },
-    { leaderId: stalinId, type: "Arribada al poder", content: "1934", level: 2 },
+    { leaderId: stalinId, type: "Arribada al poder", content: "1922-1929", level: 2 },
     { leaderId: francoId, type: "Arribada al poder", content: "1939", level: 2 },
 
     // Nivell 3: Forces i Mostra de força (Amb fotos)
-    { leaderId: mussoliniId, type: "Forces", content: "https://interferencia.cl/sites/default/files/styles/article/public/camisas-negras-de-mussolini.jpg?itok=TdJsxXBE", level: 3 },
-    { leaderId: hitlerId, type: "Forces", content: "https://encyclopedia.ushmm.org/images/large/87094319-91af-4575-b0bc-55165b4406de.jpg", level: 3 },
+    { leaderId: mussoliniId, type: "Forces", content: "Camises Negres|https://interferencia.cl/sites/default/files/styles/article/public/camisas-negras-de-mussolini.jpg?itok=TdJsxXBE", level: 3 },
+    { leaderId: hitlerId, type: "Forces", content: "SS (Schutzstaffel)|https://encyclopedia.ushmm.org/images/large/87094319-91af-4575-b0bc-55165b4406de.jpg", level: 3 },
     { leaderId: stalinId, type: "Forces", content: "NKVD: policia secreta soviètica", level: 3 },
     { leaderId: francoId, type: "Forces", content: "Control de la policia nacional i forces armades", level: 3 },
-    { leaderId: mussoliniId, type: "Mostra de força", content: "https://www.esquerda.net/sites/default/files/imagens/10-2022/image_processing20221027-25360-1yoqg4m_0.jpeg", level: 3 },
+    { leaderId: mussoliniId, type: "Mostra de força", content: "Marxa sobre Roma (1922)|https://www.esquerda.net/sites/default/files/imagens/10-2022/image_processing20221027-25360-1yoqg4m_0.jpeg", level: 3 },
     { leaderId: hitlerId, type: "Mostra de força", content: "Putsch de Munic", level: 3 },
     { leaderId: stalinId, type: "Mostra de força", content: "La Gran Purga (1936-1938)", level: 3 },
-    { leaderId: francoId, type: "Mostra de força", content: "Cop d’estat 18 juliol 1936", level: 3 },
+    { leaderId: francoId, type: "Mostra de força", content: "Cop d’estat 18 juliol 1936|https://static.abc.es/media/historia/2022/04/06/guernica-bombardeo-kiLB--1200x630@abc.jpg", level: 3 },
 
     // Nivell 4: Política i Lleis (Nivell extra)
     { leaderId: mussoliniId, type: "Política econòmica", content: "Proteccionisme i Autarquia", level: 4 },

@@ -13,7 +13,7 @@ export function LeaderColumn({ leader, stats }: LeaderColumnProps) {
       data-leader-id={leader.id}
       className={cn(
         "flex flex-col items-center p-4 border-t-4 border-t-primary bg-secondary/80 vintage-border rounded-t-lg transition-all duration-300",
-        "hover:bg-secondary relative overflow-hidden group min-h-[160px]"
+        "hover:bg-secondary relative overflow-hidden group min-h-[220px] w-full"
       )}
     >
       <div className="absolute inset-0 paper-texture opacity-30 pointer-events-none"></div>

@@ -88,15 +88,6 @@ export function GamePage() {
                 FEINA HISTÒRIA 4 ESO B
               </h1>
               <h2 className="text-xl text-primary font-bold tracking-widest uppercase">Per Marcel Àvila i Asier Roset</h2>
-              
-              <div className="bg-background/80 p-6 rounded border border-border mt-4 text-left space-y-4 shadow-inner w-full">
-                <p className="text-muted-foreground leading-relaxed text-center">
-                  Benvinguts a l'aplicació interactiva sobre els líders totalitaris del segle XX.
-                </p>
-                <p className="text-sm text-muted-foreground italic text-center">
-                  Instruccions: Arrossega cada concepte o imatge al líder corresponent basant-te en la informació històrica.
-                </p>
-              </div>
 
               <div className="flex gap-4 mt-6">
                 <Button size="lg" onClick={startGame} className="text-lg px-10 py-6 animate-pulse hover:animate-none">

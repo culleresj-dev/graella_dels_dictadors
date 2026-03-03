@@ -29,6 +29,8 @@ export function DraggableCard({ card, onDrop, isShaking }: DraggableCardProps) {
       animate={controls}
       onDragEnd={(e, info) => {
         // Detect if dropped over a column
+        // info.point is absolute screen coordinates. 
+        // We use document.elementsFromPoint to find what's under the cursor.
         const elements = document.elementsFromPoint(info.point.x, info.point.y);
         const dropZone = elements.find((el) => el.hasAttribute("data-leader-id"));
         
@@ -37,10 +39,13 @@ export function DraggableCard({ card, onDrop, isShaking }: DraggableCardProps) {
           onDrop(card, leaderId, info.point.x, info.point.y);
         }
       }}
+      dragConstraints={{ top: -1000, bottom: 1000, left: -1000, right: 1000 }}
+      dragElastic={0.1}
       whileDrag={{ 
-        scale: 1.05, 
-        rotate: Math.random() * 4 - 2,
-        zIndex: 50 
+        scale: 1.1, 
+        rotate: Math.random() * 6 - 3,
+        zIndex: 100,
+        boxShadow: "0px 10px 20px rgba(0,0,0,0.3)"
       }}
       whileHover={{ y: -2 }}
       className={cn(
@@ -58,7 +63,12 @@ export function DraggableCard({ card, onDrop, isShaking }: DraggableCardProps) {
           {card.type}
         </span>
       </div>
-      {card.content.startsWith("http") ? (
+      {card.content.includes("|") ? (
+        <div className="flex flex-col gap-2">
+          <p className="text-sm font-medium font-display leading-tight">{card.content.split("|")[0]}</p>
+          <img src={card.content.split("|")[1]} alt={card.type} className="w-full h-32 object-contain rounded-sm" />
+        </div>
+      ) : card.content.startsWith("http") ? (
         <img src={card.content} alt={card.type} className="w-full h-32 object-contain rounded-sm" />
       ) : (
         <p className="text-sm font-medium font-display leading-relaxed">{card.content}</p>
